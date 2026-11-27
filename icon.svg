@@ -1,31 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
     <clipPath id="icon-glass-clip">
-      <path d="M166 124 H346 L304 400 Q302 414 288 414 H224 Q210 414 208 400 Z"/>
+      <path d="M118 106 H394 L350 420 Q348 440 330 440 H182 Q164 440 162 420 Z"/>
     </clipPath>
-    <linearGradient id="icon-liquid" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#9FCB76"/>
-      <stop offset="1" stop-color="#6FA84A"/>
-    </linearGradient>
     <linearGradient id="icon-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFDF8"/>
       <stop offset="1" stop-color="#FBEFDD"/>
     </linearGradient>
+    <linearGradient id="icon-liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8D07C"/>
+      <stop offset="1" stop-color="#6BA346"/>
+    </linearGradient>
+    <radialGradient id="icon-berry" cx="35%" cy="28%" r="72%">
+      <stop offset="0" stop-color="#D9E98A"/>
+      <stop offset="1" stop-color="#7C982B"/>
+    </radialGradient>
   </defs>
 
   <rect width="512" height="512" fill="url(#icon-bg)"/>
 
   <g clip-path="url(#icon-glass-clip)">
-    <path d="M140 190 q30 -18 60 0 t60 0 t60 0 t60 0 V430 H140 Z" fill="url(#icon-liquid)"/>
+    <path d="M100 196 q30 -20 60 0 t60 0 t60 0 t60 0 t60 0 V460 H100 Z" fill="url(#icon-liquid)"/>
   </g>
 
-  <circle cx="232" cy="252" r="34" fill="#8FAE3C"/>
-  <circle cx="286" cy="318" r="28" fill="#8FAE3C"/>
-  <circle cx="221" cy="241" r="9" fill="#DCEBAF"/>
-  <circle cx="277" cy="309" r="7" fill="#DCEBAF"/>
+  <circle cx="222" cy="272" r="46" fill="url(#icon-berry)"/>
+  <circle cx="302" cy="358" r="36" fill="url(#icon-berry)"/>
+  <circle cx="208" cy="258" r="12" fill="#EDF5C8"/>
+  <circle cx="292" cy="348" r="9" fill="#EDF5C8"/>
 
-  <path d="M166 124 H346 L304 400 Q302 414 288 414 H224 Q210 414 208 400 Z"
-        fill="none" stroke="#B9CFC9" stroke-width="10" stroke-linejoin="round"/>
-  <ellipse cx="256" cy="124" rx="90" ry="16" fill="none" stroke="#B9CFC9" stroke-width="10"/>
-  <path d="M196 168 L222 372" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.55"/>
+  <path d="M118 106 H394 L350 420 Q348 440 330 440 H182 Q164 440 162 420 Z"
+        fill="none" stroke="#9FBDB4" stroke-width="14" stroke-linejoin="round"/>
+  <ellipse cx="256" cy="106" rx="138" ry="20" fill="none" stroke="#9FBDB4" stroke-width="14"/>
+  <path d="M166 180 L204 390" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" opacity="0.5"/>
 </svg>

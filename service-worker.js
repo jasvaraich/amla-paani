@@ -1,5 +1,14 @@
-var CACHE = 'amla-paani-v1';
-var ASSETS = ['./', './index.html', './styles.css', './app.js', './icon.svg', './manifest.json'];
+var CACHE = 'amla-paani-v2';
+var ASSETS = [
+  './',
+  './index.html',
+  './styles.css',
+  './app.js',
+  './icon.svg',
+  './apple-touch-icon.png',
+  './icon-1024.png',
+  './manifest.json'
+];
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
