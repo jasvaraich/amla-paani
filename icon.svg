@@ -30,6 +30,6 @@
 
   <path d="M118 106 H394 L350 420 Q348 440 330 440 H182 Q164 440 162 420 Z"
         fill="none" stroke="#9FBDB4" stroke-width="14" stroke-linejoin="round"/>
-  <ellipse cx="256" cy="106" rx="138" ry="20" fill="none" stroke="#9FBDB4" stroke-width="14"/>
+  <path d="M118 106 A138 20 0 0 0 394 106" fill="none" stroke="#9FBDB4" stroke-width="14"/>
   <path d="M166 180 L204 390" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" opacity="0.5"/>
 </svg>
