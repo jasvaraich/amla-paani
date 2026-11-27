@@ -1,0 +1,20 @@
+{
+  "name": "ਆਂਵਲਾ ਪਾਣੀ",
+  "short_name": "ਆਂਵਲਾ ਪਾਣੀ",
+  "description": "ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ — ਰੋਜ਼ਾਨਾ ਯਾਦ",
+  "lang": "pa",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8EE",
+  "theme_color": "#FFF8EE",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

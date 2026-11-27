@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="icon-glass-clip">
+      <path d="M166 124 H346 L304 400 Q302 414 288 414 H224 Q210 414 208 400 Z"/>
+    </clipPath>
+    <linearGradient id="icon-liquid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FCB76"/>
+      <stop offset="1" stop-color="#6FA84A"/>
+    </linearGradient>
+    <linearGradient id="icon-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FBEFDD"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#icon-bg)"/>
+
+  <g clip-path="url(#icon-glass-clip)">
+    <path d="M140 190 q30 -18 60 0 t60 0 t60 0 t60 0 V430 H140 Z" fill="url(#icon-liquid)"/>
+  </g>
+
+  <circle cx="232" cy="252" r="34" fill="#8FAE3C"/>
+  <circle cx="286" cy="318" r="28" fill="#8FAE3C"/>
+  <circle cx="221" cy="241" r="9" fill="#DCEBAF"/>
+  <circle cx="277" cy="309" r="7" fill="#DCEBAF"/>
+
+  <path d="M166 124 H346 L304 400 Q302 414 288 414 H224 Q210 414 208 400 Z"
+        fill="none" stroke="#B9CFC9" stroke-width="10" stroke-linejoin="round"/>
+  <ellipse cx="256" cy="124" rx="90" ry="16" fill="none" stroke="#B9CFC9" stroke-width="10"/>
+  <path d="M196 168 L222 372" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.55"/>
+</svg>

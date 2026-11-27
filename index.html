@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pa">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ਆਂਵਲਾ ਪਾਣੀ</title>
+<meta name="theme-color" content="#FFF8EE">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ਆਂਵਲਾ ਪਾਣੀ">
+<meta name="description" content="ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ — ਰੋਜ਼ਾਨਾ ਯਾਦ">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <header class="head">
+    <p class="date" id="dateLine"></p>
+  </header>
+
+  <main class="main">
+    <h1 class="title">ਆਂਵਲਾ ਪਾਣੀ</h1>
+    <p class="subtitle">ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ</p>
+
+    <div class="glass-wrap" id="glassWrap">
+      <svg class="glass" viewBox="0 0 200 250" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="glassClip">
+            <path d="M52 56 H148 L136 212 Q134 226 120 226 H80 Q66 226 64 212 Z"/>
+          </clipPath>
+          <linearGradient id="liquidGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#9FCB76"/>
+            <stop offset="1" stop-color="#6FA84A"/>
+          </linearGradient>
+          <radialGradient id="berryGrad" cx="35%" cy="30%" r="70%">
+            <stop offset="0" stop-color="#D2E27E"/>
+            <stop offset="1" stop-color="#7D9B2E"/>
+          </radialGradient>
+        </defs>
+
+        <g clip-path="url(#glassClip)">
+          <path d="M40 96 q14 -10 30 0 t30 0 t30 0 t30 0 V250 H40 Z" fill="url(#liquidGrad)"/>
+          <circle cx="92" cy="140" r="17" fill="url(#berryGrad)"/>
+          <circle cx="116" cy="176" r="14" fill="url(#berryGrad)"/>
+          <circle cx="86" cy="134" r="4" fill="#EAF3C8" opacity="0.85"/>
+          <circle cx="112" cy="171" r="3" fill="#EAF3C8" opacity="0.85"/>
+          <circle cx="76" cy="196" r="3" fill="#CFE3AE" opacity="0.75"/>
+          <circle cx="128" cy="120" r="3.5" fill="#CFE3AE" opacity="0.75"/>
+        </g>
+
+        <path d="M52 56 H148 L136 212 Q134 226 120 226 H80 Q66 226 64 212 Z"
+              fill="none" stroke="#B9CFC9" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="56" rx="48" ry="7" fill="none" stroke="#B9CFC9" stroke-width="3"/>
+        <path d="M70 74 L78 190" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+      </svg>
+
+      <div class="badge" aria-hidden="true">✓</div>
+
+      <div class="sparkles" aria-hidden="true">
+        <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b>
+      </div>
+    </div>
+
+    <p class="prompt" id="prompt">ਅੱਜ ਆਂਵਲਾ ਪਾਣੀ ਪੀਤਾ?</p>
+
+    <button class="tap-btn" id="mainBtn" type="button">
+      <span id="mainBtnText">ਹਾਂ, ਪੀ ਲਿਆ</span>
+    </button>
+
+    <p class="praise" id="praise" role="status" aria-live="polite"></p>
+
+    <section class="week" aria-label="ਇਹ ਹਫ਼ਤਾ">
+      <div class="dots" id="weekDots"></div>
+    </section>
+
+    <p class="streak" id="streakLine"></p>
+
+    <button class="undo" id="undoBtn" type="button" hidden>ਗਲਤੀ ਹੋ ਗਈ? ਹਟਾਓ</button>
+  </main>
+
+  <footer class="foot">
+    <button class="ghost-btn" id="settingsBtn" type="button">ਯਾਦ ਦਿਹਾਣੀ</button>
+  </footer>
+</div>
+
+<div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <h2 id="sheetTitle">ਯਾਦ ਦਿਹਾਣੀ</h2>
+  <p class="sheet-note">ਰੋਜ਼ ਕਿੰਨੇ ਵਜੇ ਯਾਦ ਕਰਾਈਏ?</p>
+  <input type="time" id="timeInput" value="07:00" aria-label="ਸਮਾਂ">
+  <button class="primary-btn" id="icsBtn" type="button">ਕੈਲੰਡਰ ਵਿੱਚ ਯਾਦ ਦਿਹਾਣੀ ਪਾਓ</button>
+  <p class="sheet-hint" id="icsHint">ਇੱਕ ਰੋਜ਼ਾਨਾ ਯਾਦ ਦਿਹਾਣੀ ਤੁਹਾਡੇ ਕੈਲੰਡਰ ਵਿੱਚ ਜੁੜ ਜਾਵੇਗੀ।</p>
+  <button class="close-btn" id="closeSheet" type="button">ਬੰਦ ਕਰੋ</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
