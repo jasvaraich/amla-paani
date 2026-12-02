@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="pa">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ਆਂਵਲਾ ਪਾਣੀ</title>
+<title>Amla Paani</title>
 <meta name="theme-color" content="#FFF8EE">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="ਆਂਵਲਾ ਪਾਣੀ">
-<meta name="description" content="ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ — ਰੋਜ਼ਾਨਾ ਯਾਦ">
+<meta name="apple-mobile-web-app-title" content="Amla Paani">
+<meta name="description" content="One glass of amla water every morning — a daily reminder">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="apple-touch-icon.png" sizes="180x180" type="image/png">
@@ -24,8 +24,8 @@
   </header>
 
   <main class="main">
-    <h1 class="title">ਆਂਵਲਾ ਪਾਣੀ</h1>
-    <p class="subtitle">ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ</p>
+    <h1 class="title">Amla Paani</h1>
+    <p class="subtitle">One glass every morning</p>
 
     <div class="glass-wrap" id="glassWrap">
       <svg class="glass" viewBox="0 0 200 250" aria-hidden="true" focusable="false">
@@ -66,37 +66,37 @@
       </div>
     </div>
 
-    <p class="prompt" id="prompt">ਅੱਜ ਆਂਵਲਾ ਪਾਣੀ ਪੀਤਾ?</p>
+    <p class="prompt" id="prompt">Did you drink amla water today?</p>
 
     <button class="tap-btn" id="mainBtn" type="button">
-      <span id="mainBtnText">ਹਾਂ, ਪੀ ਲਿਆ</span>
+      <span id="mainBtnText">Yes, I drank it</span>
     </button>
 
     <p class="praise" id="praise" role="status" aria-live="polite"></p>
 
-    <section class="week" aria-label="ਇਹ ਹਫ਼ਤਾ">
+    <section class="week" aria-label="This week">
       <div class="dots" id="weekDots"></div>
     </section>
 
     <p class="streak" id="streakLine"></p>
 
-    <button class="undo" id="undoBtn" type="button" hidden>ਗਲਤੀ ਹੋ ਗਈ? ਹਟਾਓ</button>
+    <button class="undo" id="undoBtn" type="button" hidden>Tapped by mistake? Undo</button>
   </main>
 
   <footer class="foot">
-    <button class="ghost-btn" id="settingsBtn" type="button">ਯਾਦ ਦਿਹਾਣੀ</button>
+    <button class="ghost-btn" id="settingsBtn" type="button">Reminder</button>
   </footer>
 </div>
 
 <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
 
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
-  <h2 id="sheetTitle">ਯਾਦ ਦਿਹਾਣੀ</h2>
-  <p class="sheet-note">ਰੋਜ਼ ਕਿੰਨੇ ਵਜੇ ਯਾਦ ਕਰਾਈਏ?</p>
-  <input type="time" id="timeInput" value="07:00" aria-label="ਸਮਾਂ">
-  <button class="primary-btn" id="icsBtn" type="button">ਕੈਲੰਡਰ ਵਿੱਚ ਯਾਦ ਦਿਹਾਣੀ ਪਾਓ</button>
-  <p class="sheet-hint" id="icsHint">ਇੱਕ ਰੋਜ਼ਾਨਾ ਯਾਦ ਦਿਹਾਣੀ ਤੁਹਾਡੇ ਕੈਲੰਡਰ ਵਿੱਚ ਜੁੜ ਜਾਵੇਗੀ।</p>
-  <button class="close-btn" id="closeSheet" type="button">ਬੰਦ ਕਰੋ</button>
+  <h2 id="sheetTitle">Morning reminder</h2>
+  <p class="sheet-note">What time each morning?</p>
+  <input type="time" id="timeInput" value="07:00" aria-label="Time">
+  <button class="primary-btn" id="icsBtn" type="button">Add reminder to Calendar</button>
+  <p class="sheet-hint" id="icsHint">A daily reminder will be added to your Calendar.</p>
+  <button class="close-btn" id="closeSheet" type="button">Close</button>
 </div>
 
 <script src="app.js"></script>

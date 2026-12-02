@@ -1,4 +1,4 @@
-var CACHE = 'amla-paani-v2';
+var CACHE = 'amla-paani-v3';
 var ASSETS = [
   './',
   './index.html',

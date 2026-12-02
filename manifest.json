@@ -1,8 +1,8 @@
 {
-  "name": "ਆਂਵਲਾ ਪਾਣੀ",
-  "short_name": "ਆਂਵਲਾ ਪਾਣੀ",
-  "description": "ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ — ਰੋਜ਼ਾਨਾ ਯਾਦ",
-  "lang": "pa",
+  "name": "Amla Paani",
+  "short_name": "Amla Paani",
+  "description": "One glass of amla water every morning — a daily reminder",
+  "lang": "en",
   "start_url": ".",
   "scope": ".",
   "display": "standalone",

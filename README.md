@@ -1,32 +1,46 @@
-# ਆਂਵਲਾ ਪਾਣੀ
+# Amla Paani
 
-A one-screen daily habit tracker for ਪਹਿਲੀ ਚੀਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ।
-All the text on screen is in Punjabi (Gurmukhi), the type is large, and there is one button.
+A one-screen daily habit tracker for the morning glass of amla (gooseberry) water with pink salt.
+The type is large, there is one button, and the check-in takes a single tap.
 
-**ਲਿੰਕ:** https://jasvaraich.github.io/amla-paani/
+**Link:** https://jasvaraich.github.io/amla-paani/
 
-## ਮੁੱਖ ਸਕਰੀਨ 'ਤੇ ਲਗਾਉਣਾ (Add to Home Screen)
+The interface is in English. The encouragement is deliberately left in Punjabi (Gurmukhi):
+the line after a check-in, the milestone messages, the missed-day line, and the title of the
+daily calendar reminder.
 
-iPhone ਦੇ **Safari** ਵਿੱਚ ਲਿੰਕ ਖੋਲ੍ਹੋ (Chrome ਜਾਂ Instagram ਵਿੱਚ ਨਹੀਂ):
+## Add to Home Screen (iPhone)
 
-1. ਹੇਠਾਂ ਵਿਚਕਾਰ **Share** ਬਟਨ (ਚੌਕੌਰ ਤੀਰ ਵਾਲਾ) ਦਬਾਓ।
-2. ਹੇਠਾਂ ਸਕ੍ਰੋਲ ਕਰੋ ਅਤੇ **Add to Home Screen** ਦਬਾਓ।
-3. ਉੱਪਰ ਸੱਜੇ **Add** ਦਬਾਓ।
+Open the link in **Safari** on the iPhone (not Chrome, not the Instagram browser):
 
-ਹੁਣ ਹੋਮ ਸਕਰੀਨ 'ਤੇ **ਆਂਵਲਾ ਪਾਣੀ** ਦਾ ਆਈਕਨ ਆ ਜਾਵੇਗਾ। ਇੱਕ ਟੈਪ ਨਾਲ ਐਪ ਪੂਰੀ ਸਕਰੀਨ ਵਿੱਚ ਖੁੱਲ੍ਹੇਗਾ।
+1. Tap the **Share** button at the bottom (the square with an arrow).
+2. Scroll down and tap **Add to Home Screen**.
+3. Tap **Add** at the top right.
 
-## ਸਵੇਰ ਦੀ ਯਾਦ ਦਿਹਾਣੀ (Morning reminder)
+The **Amla Paani** icon then sits on the Home Screen, and one tap opens the app full screen.
 
-ਐਪ ਦੇ ਹੇਠਾਂ **ਯਾਦ ਦਿਹਾਣੀ** ਦਬਾਓ, ਸਮਾਂ ਚੁਣੋ, ਫਿਰ **ਕੈਲੰਡਰ ਵਿੱਚ ਯਾਦ ਦਿਹਾਣੀ ਪਾਓ** ਦਬਾਓ।
-ਇੱਕ ਰੋਜ਼ਾਨਾ ਰਿਮਾਈਂਡਰ ਤੁਹਾਡੇ iPhone ਦੇ Calendar ਵਿੱਚ ਜੁੜ ਜਾਵੇਗਾ, ਜੋ ਰੋਜ਼ ਉਸੇ ਵੇਲੇ ਆਵੇਗਾ।
+## Morning reminder
+
+Tap **Reminder** at the bottom of the app, pick a time, then tap **Add reminder to Calendar**.
+A daily repeating event is added to the iPhone's Calendar, and it notifies at that time every day.
+The notification title is in Punjabi: **ਆਂਵਲਾ ਪਾਣੀ ਪੀਓ**.
+
+The download goes through Safari's file handling, so the first time it may ask whether to open
+the file; open it to add the event.
 
 ## How it works
 
-- One tap marks today as done. There is a small "ਗਲਤੀ ਹੋ ਗਈ? ਹਟਾਓ" link if it was tapped by mistake.
+- One tap marks today as done. A small "Tapped by mistake? Undo" link removes it again.
 - The row of seven dots shows the current week, Monday to Sunday.
 - The streak line shows days in a row and total days. A missed day never resets progress to nothing.
-- Check-ins are saved in the phone's browser storage (`localStorage`), so no account and no internet is needed after the first load. A home-screen web app shares this storage with Safari for the same address.
+- Check-ins are saved in the phone's browser storage (`localStorage`), so no account and no internet is needed after the first load. A Home Screen web app shares this storage with Safari for the same address.
 - Data belongs to one web address. If the app moves to a different link, existing check-ins stay on the old one.
+- The app name and icon are taken when it is added to the Home Screen, so a renamed or redesigned app needs to be removed from the Home Screen and added again.
+
+## Health note
+
+Amla with pink salt is a common morning drink, but salt and amla can matter for blood pressure,
+kidney or sugar conditions, or with some medicines. Worth a word with their doctor.
 
 ## Hosting
 
@@ -50,3 +64,5 @@ All paths in the app are relative, so it works under the `/amla-paani/` subpath.
 | `service-worker.js` | Keeps the app opening fast, and working without internet |
 
 The PNG icons are rendered from `icon.svg`, so edit the SVG and re-render both PNGs to change the icon.
+Bump the cache name in `service-worker.js` whenever the other files change, so an installed copy
+picks up the new version.

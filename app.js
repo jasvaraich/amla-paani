@@ -3,9 +3,9 @@
 
   var KEY = 'amla-paani-v1';
 
-  var WEEKDAY = ['ਐਤਵਾਰ', 'ਸੋਮਵਾਰ', 'ਮੰਗਲਵਾਰ', 'ਬੁੱਧਵਾਰ', 'ਵੀਰਵਾਰ', 'ਸ਼ੁੱਕਰਵਾਰ', 'ਸ਼ਨਿੱਚਰਵਾਰ'];
-  var MONTH = ['ਜਨਵਰੀ', 'ਫ਼ਰਵਰੀ', 'ਮਾਰਚ', 'ਅਪ੍ਰੈਲ', 'ਮਈ', 'ਜੂਨ', 'ਜੁਲਾਈ', 'ਅਗਸਤ', 'ਸਤੰਬਰ', 'ਅਕਤੂਬਰ', 'ਨਵੰਬਰ', 'ਦਸੰਬਰ'];
-  var WEEK_LABEL = ['ਸੋ', 'ਮੰ', 'ਬੁ', 'ਵੀ', 'ਸ਼ੁ', 'ਸ਼', 'ਐ'];
+  var WEEKDAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var WEEK_LABEL = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
 
   var MILESTONES = {
     7: '7 ਦਿਨ ਪੂਰੇ! ਵਾਹ, ਕਮਾਲ!',
@@ -102,10 +102,10 @@
   /* ---------------- text ---------------- */
 
   function streakText(streak, total) {
-    if (total === 0) return 'ਅੱਜ ਤੋਂ ਸ਼ੁਰੂਆਤ ਕਰੀਏ';
+    if (total === 0) return 'Start today';
     var parts = [];
-    if (streak > 0) parts.push('ਲਗਾਤਾਰ ' + streak + ' ਦਿਨ');
-    parts.push('ਕੁੱਲ ' + total + ' ਦਿਨ');
+    if (streak > 0) parts.push(streak + (streak === 1 ? ' day in a row' : ' days in a row'));
+    parts.push(total + (total === 1 ? ' day total' : ' days total'));
     return parts.join(' · ');
   }
 
@@ -146,8 +146,8 @@
 
     document.body.classList.toggle('is-done', done);
 
-    el.prompt.textContent = done ? 'ਸ਼ਾਬਾਸ਼, ਅੱਜ ਦਾ ਕੰਮ ਪੂਰਾ!' : 'ਅੱਜ ਆਂਵਲਾ ਪਾਣੀ ਪੀਤਾ?';
-    el.mainBtnText.textContent = done ? 'ਹੋ ਗਿਆ ✓' : 'ਹਾਂ, ਪੀ ਲਿਆ';
+    el.prompt.textContent = done ? 'ਸ਼ਾਬਾਸ਼, ਅੱਜ ਦਾ ਕੰਮ ਪੂਰਾ!' : 'Did you drink amla water today?';
+    el.mainBtnText.textContent = done ? 'Done ✓' : 'Yes, I drank it';
     el.mainBtn.disabled = done;
     el.undoBtn.hidden = !done;
 
@@ -241,7 +241,7 @@
       'T' + pad(now.getUTCHours()) + pad(now.getUTCMinutes()) + pad(now.getUTCSeconds()) + 'Z';
 
     var summary = 'ਆਂਵਲਾ ਪਾਣੀ ਪੀਓ';
-    var desc = 'ਰੋਜ਼ ਸਵੇਰੇ ਇੱਕ ਗਲਾਸ ਆਂਵਲਾ ਪਾਣੀ।';
+    var desc = 'One glass of amla water every morning.';
 
     return [
       'BEGIN:VCALENDAR',
@@ -282,7 +282,7 @@
     document.body.removeChild(link);
     window.setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
 
-    el.icsHint.textContent = 'ਫਾਈਲ ਡਾਊਨਲੋਡ ਹੋਈ ਹੈ। ਜੇ ਕੈਲੰਡਰ ਆਪਣੇ ਆਪ ਨਾ ਖੁੱਲ੍ਹੇ, ਤਾਂ ਉਸ ਫਾਈਲ ਨੂੰ ਖੋਲ੍ਹੋ।';
+    el.icsHint.textContent = 'The file has downloaded. If Calendar doesn\'t open by itself, open the file.';
   });
 
   /* ---------------- offline cache ---------------- */
