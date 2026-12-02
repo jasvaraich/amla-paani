@@ -50,6 +50,11 @@ GitHub then publishes it at https://jasvaraich.github.io/amla-paani/ .
 
 All paths in the app are relative, so it works under the `/amla-paani/` subpath.
 
+## Versions
+
+`VERSIONS.md` lists the snapshots you can return to, with their dates and commit hashes, and how to go back.
+The branch `stable` points at v1, the version from before the family view.
+
 ## Files
 
 | File | What it is |
@@ -62,6 +67,7 @@ All paths in the app are relative, so it works under the `/amla-paani/` subpath.
 | `apple-touch-icon.png` | 180×180 icon iOS puts on the Home Screen |
 | `icon-1024.png` | Large icon for the web app manifest |
 | `service-worker.js` | Keeps the app opening fast, and working without internet |
+| `VERSIONS.md` | The snapshots you can return to, and how to go back |
 
 The PNG icons are rendered from `icon.svg`, so edit the SVG and re-render both PNGs to change the icon.
 Bump the cache name in `service-worker.js` whenever the other files change, so an installed copy
